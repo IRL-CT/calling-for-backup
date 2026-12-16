@@ -1,0 +1,7 @@
+Friedman test, complete cases n = 42: chi2(2) = 3.19, p = 0.203, Kendall W = 0.038
+Wilcoxon Error 1 vs 2: n = 44, W = 382.0, p = 0.191 (Bonferroni x3: 0.574), median difference = 0.55 s
+Wilcoxon Error 2 vs 3: n = 43, W = 405.0, p = 0.419 (Bonferroni x3: 1.000), median difference = 0.38 s
+Wilcoxon Error 1 vs 3: n = 43, W = 366.0, p = 0.201 (Bonferroni x3: 0.602), median difference = 0.40 s
+Spread: Fligner-Killeen p = 0.096; Brown-Forsythe p = 0.314
+Median duration of the robot error utterance: 1.84 s
+If measured from the END of the utterance: medians 0.85, 0.84, 1.10 s; negative values: 7 of 138

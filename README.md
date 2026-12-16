@@ -92,6 +92,7 @@ These are hypothesis-generating and should be validated in longer-term child-rob
 ├── survey_analysis/          # Robot perception questionnaire
 │   ├── answers_rounds.csv            # Pre/post ratings per participant
 │   └── survey_analysis.ipynb
+├── round2_analysis/          # Scripts and outputs for the counts, effect sizes, latency tests and figures in the current manuscript
 ├── data_processing/          # Face-blurring script used for the video frames
 ├── stimulus_videos/          # Information on the stimulus videos
 └── docs/                     # Figures, video figure and a summary page

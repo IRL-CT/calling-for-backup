@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Calling for Backup: How Children Navigate Successive Robot Communication Failures</title>
+    <title>Calling for Backup: Design Insights from Children Navigating Successive Robot Communication Failures</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,7 +16,7 @@
         </div>
 
         <!-- Title -->
-        <h1>Calling for Backup: How Children Navigate Successive Robot Communication Failures</h1>
+        <h1>Calling for Backup: Design Insights from Children Navigating Successive Robot Communication Failures</h1>
 
         <!-- Authors -->
         <p class="authors">
@@ -26,10 +26,10 @@
             <a href="https://www.wendyju.com/">Wendy Ju</a><sup>1,4</sup>
         </p>
         <p class="affiliation">
-            <sup>1</sup>Cornell University · <sup>2</sup> Lasige, Faculdade de Ciências · <sup>3</sup> ITI/LarSys, Universidade de Lisboa· <sup>4</sup>Cornell Tech<br>
+            <sup>1</sup>Cornell University · <sup>2</sup> Lasige, Faculdade de Ciências · <sup>3</sup> ITI/LarSys, Universidade de Lisboa · <sup>4</sup>Cornell Tech<br>
             *Equal contribution
         </p>
-        <p class="venue">TBD</p>
+        <p class="venue">Manuscript under review</p>
 
         <!-- Main Video Figure -->
         <div class="figure">
@@ -40,46 +40,13 @@
             <p class="caption"><em>Reactions to successive robot error. After providing instructions to the child, the robot fails to understand their prompt three times.</em></p>
         </div>
 
-        <!-- Design Insights -->
-        <h2>Design Insights for Child-Robot Interaction</h2>
-        <table>
-            <thead>
-            <tr>
-                <th>Observed Behavior</th>
-                <th>Design Implication</th>
-            </tr>
-            </thead>
-            <tbody>
-            <tr>
-                <td>Children's perception remained stable despite successive errors</td>
-                <td><strong>Design for Error Tolerance:</strong> Focus on managing errors gracefully rather than aggressively eliminating them. Allow minor errors without elaborate apologies.</td>
-            </tr>
-            <tr>
-                <td>Children frequently call for adult help after repeated failures</td>
-                <td><strong>Facilitate External Help-Seeking:</strong> Recognize requests for human assistance as valid and implement graceful handoff mechanisms.</td>
-            </tr>
-            <tr>
-                <td>Children use sophisticated verbal strategies (repetition, specificity, politeness)</td>
-                <td><strong>Implement Multi-Layered Conversational Repair:</strong> Design systems sensitive to prompt reformulation and increase error confidence based on politeness markers.</td>
-            </tr>
-            <tr>
-                <td>Children exhibit dynamic engagement patterns</td>
-                <td><strong>Employ Non-Intrusive Error Recovery:</strong> Recognize disengagement as active problem-solving. Avoid intrusive re-engagement; monitor passively.</td>
-            </tr>
-            <tr>
-                <td>Response latencies increase with successive errors</td>
-                <td><strong>Utilize Timing as Failure Metric:</strong> Integrate response latency analysis as real-time measure of cognitive load and distress.</td>
-            </tr>
-            </tbody>
-        </table>
-
         <!-- Abstract -->
         <h2>Abstract</h2>
         <p>
-            How do children respond to repeated robot errors? While prior research has examined adult reactions to successive robot errors, children's responses remain largely unexplored. In this study, we explore children's reactions to robot <strong>social errors</strong> and <strong>performance errors</strong>. For the latter, this study reproduces the successive robot failure paradigm of Liu et al. with child participants (N=59, ages 8-10) to examine how young users respond to repeated robot conversational errors.
+            In this study, we explore children's reactions to robot <strong>social errors</strong> and <strong>performance errors</strong>. For the latter, this study reproduces the successive robot failure paradigm of Liu et al. with child participants (N=59, ages 8-10) to examine how young users respond to repeated robot conversational errors. Participants interacted with a robot that failed to understand their prompts three times in succession, with their behavioral responses video-recorded and analyzed.
         </p>
         <p>
-            We found both similarities and differences compared to adult responses. Like adults, children adjusted their prompts, modified their verbal tone, and exhibited increasingly emotional non-verbal responses throughout successive errors. However, children demonstrated more <strong>disengagement behaviors</strong>, including temporarily ignoring the robot or actively seeking an adult. Errors did not affect participants' perception of the robot, suggesting more flexible conversational expectations in children.
+            In a qualitative comparison with the adult responses reported in the original study, we found both similarities and differences. Like adults, children adjusted their prompts, modified their verbal tone, and displayed confusion and, after later errors, frustration. However, children showed more <strong>disengagement behaviors</strong>, including temporarily ignoring the robot or actively seeking an adult. Under this protocol, we found no evidence that the errors changed children's ratings of the robot, which were high both before and after the interaction. We offer preliminary design insights for more effective and developmentally appropriate human-robot interaction systems for young users.
         </p>
 
         <!-- Research Question -->
@@ -88,16 +55,16 @@
         <div class="rq-section">
             <p><strong>How do children perceive and react to repeated robot error?</strong></p>
 
-            <p>To investigate this question, we examine children's responses to two types of robot failures:</p>
+            <p>We look at children's responses to two specific robot failures:</p>
 
             <div class="rq-box">
                 <h3>Social Error (Interruption)</h3>
-                <p>Robot inappropriately interrupts the child during conversation, violating social norms.</p>
+                <p>The robot interrupts the child while they are answering its question.</p>
             </div>
 
             <div class="rq-box">
                 <h3>Performance Error (Successive Failure)</h3>
-                <p>Robot fails to understand the child's request to "call the researcher" three successive times.</p>
+                <p>The robot fails to understand the child's request to "call the researcher" three successive times.</p>
             </div>
         </div>
 
@@ -111,55 +78,45 @@
         </div>
         <p class="caption"><em>Experimental setup (A) and study protocol. After a short introduction to robot Simon, children watch a series of videos on the laptop. Following this, they fill out a small survey evaluating different dimensions of robot perception. Once they finish, Simon asks them some questions: depending on the condition, it will interrupt their answers (social error) or not. After this, Simon fails to understand the participants’ request to call the researcher (performance error). After 3 successive errors, the researcher is called back into the room. Before ending the session, the child repeats the robot perception survey.</em></p>
 
-        <p><strong>Participants:</strong> 59 children, ages 8-10 (32 boys, 27 girls), recruited through local school network in Portugal.</p>
+        <p><strong>Participants:</strong> 59 children, ages 8-10 (32 boys, 27 girls), recruited through a local school network in Portugal.</p>
 
-        <p><strong>Design:</strong> Between-subjects design with two conditions:</p>
+        <p><strong>Design:</strong> Between-subjects for the social error:</p>
         <ul>
-            <li><strong>Interruption (n=30):</strong> Robot interrupts child before they finish answering</li>
+            <li><strong>Interruption (n=30):</strong> Robot interrupts the child before they finish answering</li>
             <li><strong>Control (n=29):</strong> Robot does not interrupt</li>
-            <li>All participants experienced 3 successive performance errors</li>
+            <li>All participants experienced the successive performance errors</li>
         </ul>
 
-        <p><strong>Protocol:</strong> ~7 minute session including: (1) Introduction to robot, (2) Video visualization task, (3) Pre-interaction survey, (4) Social error manipulation, (5) Performance error (3 failures), (6) Post-interaction survey, (7) Debriefing.</p>
+        <p><strong>Protocol:</strong> ~7 minute session: (1) introduction to the robot, (2) video visualization task, (3) pre-interaction survey, (4) social error manipulation, (5) performance error (3 failures), (6) post-interaction survey, (7) debriefing. The robot was teleoperated (Wizard-of-Oz). The error sequence itself lasted 36.3 ± 16.1 seconds.</p>
 
-        
+        <p><strong>Analysed samples:</strong> questionnaire n=52; social error n=53; reaction annotation n=50, of whom 46 experienced a third error.</p>
+
+        <p><strong>How to read this page:</strong> this is a short, descriptive study. The comparison with adults is qualitative: it sets our observations next to the adult patterns reported by Liu et al. (2025), whose study differed in setting (school vs. lab), task and procedure. It is not a controlled age comparison.</p>
 
         <!-- Key Findings -->
-        <h2>Key Findings</h2>
+        <h2>What We Observed</h2>
+
+        <h3>Robot Perception</h3>
+        <ul>
+            <li>We found <strong>no evidence that the errors changed children's ratings</strong> of the robot (willingness to interact, competence, trust, social acceptance, likeability). Ratings did not differ between the Interruption and Control conditions (Mann-Whitney U, uncorrected p ≥ 0.095 on all items) or between pre and post (Wilcoxon signed-rank, uncorrected p ≥ 0.405).</li>
+            <li>This null result should be read cautiously. Ratings were close to the top of the scale before the interaction (item means 4.46–4.69 out of 5; 54–77% of children chose the maximum), and the confidence intervals cannot exclude a small-to-moderate effect.</li>
+            <li>There was no error-free control for the performance errors, so the pre–post comparison cannot separate the effect of the errors from the effect of the interaction as a whole.</li>
+        </ul>
 
         <h3>Social Error: Interruption</h3>
         <ul>
-            <li><strong>84%</strong> of children (21/25) shifted their answer to the new question, not acknowledging the interruption</li>
-            <li>Only 2 children continued responding to the previous question</li>
-            <li>Children appeared largely oblivious to interruption as a social violation</li>
+            <li>21 of 25 children in the Interruption condition went on to answer the robot's new question; 2 kept answering the previous one and 2 did not engage.</li>
+            <li>This describes behavior only. It does not tell us whether children noticed the interruption or found it inappropriate: task compliance or uncertainty about how to talk to a robot would look the same.</li>
         </ul>
 
-        <h3>Performance Error: Similarities with Adults</h3>
-        <p>Like adults (Liu et al., 2025), children demonstrated:</p>
+        <h3>Performance Error: Reactions to Successive Failures</h3>
+        <p>Counts are coded occurrences from a single annotator. Codes are non-exclusive, and the three errors rest on different numbers of children (49, 45 and 44 with at least one coded reaction).</p>
         <ul>
-            <li><strong>Verbal adaptation:</strong> Modified prompts and adjusted vocal tone/cadence</li>
-            <li><strong>Emotional progression:</strong> Evolution from confusion to frustration</li>
-            <li><strong>Response timing:</strong> Increased latencies with successive failures</li>
-            <li><strong>Interaction abandonment:</strong> Some discontinued interaction by third error</li>
-        </ul>
-
-        <h3>Performance Error: Differences from Adults</h3>
-        <ul>
-            <li><strong>Greater disengagement:</strong> More behaviors like ignoring the robot</li>
-            <li><strong>"Calling for Backup":</strong> Unlike adults, children sought help from researcher</li>
-            <li><strong>Politeness strategies:</strong> Shifted to "please" when commands failed</li>
-            <li><strong>Earlier disengagement:</strong> Started at Error I vs. adults at Error III</li>
-            <li><strong>Mixed patterns:</strong> Dynamic disengagement/re-engagement cycles</li>
-        </ul>
-
-        <h3>Behavioral Response Categories</h3>
-        <p><strong>Observed behaviors across 402 coded annotations:</strong></p>
-        <ul>
-            <li><strong>Verbal reprompting:</strong> Repeating, more specific/longer prompts, simpler prompts, term swapping</li>
-            <li><strong>Vocal modifications:</strong> Slower speech, demanding/interrogative/assertive tone</li>
-            <li><strong>Physical behaviors:</strong> Moving closer to robot, standing up, leaving room</li>
-            <li><strong>Emotional displays:</strong> Confusion, frustration, amusement/humor</li>
-            <li><strong>Disengagement:</strong> Looking for researcher, no prompt, quitting interaction</li>
+            <li><strong>Reprompting and tone:</strong> Children repeated, simplified or lengthened their prompts and changed tone or cadence. These made up 74%, 44% and 58% of coded reactions after Errors I, II and III. Seven of 50 children switched to polite forms ("please").</li>
+            <li><strong>Emotional displays:</strong> Confusion was most frequent after Error I (11 children, then 8 and 6). Frustration was not coded after Error I and was coded for 6 children after Error II and 12 after Error III.</li>
+            <li><strong>Disengagement:</strong> 32 of 50 children showed at least one disengagement code. It was most frequent after the second error (13%, 39% and 22% of coded reactions) and receded after the third. Five children were coded as quitting and four left the room.</li>
+            <li><strong>"Calling for backup":</strong> 17 of 50 children looked for or called the researcher at least once.</li>
+            <li><strong>Response latency:</strong> The median rose modestly (2.37 s, 2.70 s, 3.05 s), but the difference between errors was not statistically reliable (Friedman χ²(2) = 3.19, p = 0.20). We treat it as a descriptive trend.</li>
         </ul>
 
         <p><strong>Most common engagement trajectories (Error I → II → III):</strong></p>
@@ -169,36 +126,37 @@
             <li>Engage → Disengage → Disengage (n=4)</li>
         </ol>
 
-        <h3>Robot Perception</h3>
-        <p>
-            <strong>No significant changes</strong> in children's perception of the robot across any dimension (willingness to interact, competence, trust, social acceptance, likeability).
-            No differences between Interruption and Control conditions (Mann-Whitney U tests, Bonferroni-corrected α = 0.01).
-            This suggests children have more flexible conversational expectations with robots compared to adults.
-        </p>
+        <h3>Relation to the Adult Study</h3>
+        <p>Set against the adult patterns reported by Liu et al. (2025):</p>
+        <ul>
+            <li><strong>Also reported for adults:</strong> prompt and tone adaptation, confusion giving way to frustration, and some participants abandoning the interaction by the third error.</li>
+            <li><strong>More prominent or not reported for adults:</strong> disengagement from the first error onwards, moving between disengagement and re-engagement, shifting to polite requests, and looking for or calling an adult.</li>
+        </ul>
+        <p>These differences may reflect development, but they may equally reflect the situation: the children were at school, and the goal of the task was to get the researcher to come back. A study that varies age directly would be needed to tell these apart.</p>
 
         <!-- Data Visualizations Carousel -->
         <h2>Data Visualizations</h2>
         <div class="carousel-container">
             <div class="carousel-wrapper" id="carouselWrapper">
                 <div class="carousel-slide">
-                    <img src="figures/percentage_annotations_stacked.png" alt="Distribution of behavioral responses">
-                    <p class="caption"><em>Distribution of children's behavioral responses across successive robot errors. Shows the relative frequency of different reaction types.</em></p>
+                    <img src="figures/percentage_annotations_stacked_v2.png" alt="Stacked bar chart of the share of coded reactions in four categories for each error">
+                    <p class="caption"><em>Distribution of children's coded reactions over the four codebook categories across successive robot errors. Percentages are shares of coded occurrences within each error, not of children; codes are non-exclusive.</em></p>
                 </div>
                 <div class="carousel-slide">
-                    <img src="figures/emotional_reactions_annotations_histogram.png" alt="Emotional reactions">
-                    <p class="caption"><em>Frequency of emotional reactions across successive robot errors. Confusion peaks after Error II, while frustration progressively increases and becomes dominant by Error III. Amusement/humor remains relatively consistent across all errors.</em></p>
+                    <img src="figures/emotional_reactions_annotations_histogram_v2.png" alt="Grouped bar chart of emotional reactions per error">
+                    <p class="caption"><em>Emotional reactions across successive robot errors. Confusion is most frequent after Error I and declines afterwards; frustration is absent after Error I and is the most frequent display after Error III. Amusement/humor stays low throughout.</em></p>
                 </div>
                 <div class="carousel-slide">
-                    <img src="figures/reaction_times_by_error_boxplot_all.png" alt="Response latencies">
-                    <p class="caption"><em>Response latencies across successive robot errors. Response times increase and become more variable with successive errors, with Error III showing the longest delays and greatest variability.</em></p>
+                    <img src="figures/reaction_times_by_error_boxplot_all_v2.png" alt="Box plots of response latency for Errors I, II and III">
+                    <p class="caption"><em>Response latencies across successive robot errors, from the onset of the robot's error utterance to the child's first coded reaction. The median rises modestly and the spread is largest after Error III; the difference between errors was not statistically reliable.</em></p>
                 </div>
                 <div class="carousel-slide">
-                    <img src="figures/engagement_types_by_error.png" alt="Engagement patterns">
-                    <p class="caption"><em>Children's engagement patterns across successive robot errors. Blue bars represent continued robot engagement, green bars show disengagement from robot interaction, pink and yellow show complex engagement patterns. Notable shift from predominantly engaging behavior in Error I to mixed patterns in Errors II and III.</em></p>
+                    <img src="figures/engagement_types_by_error_v2.png" alt="Grouped bar chart of the number of children per engagement pattern for each error">
+                    <p class="caption"><em>Children's engagement patterns within each error episode. Engaging with the robot is the most common pattern after Error I (36 of 49 children); after Error II, engaging and disengaging are almost equally common (21 and 19 of 45); after Error III, engaging is again the most common (24 of 43).</em></p>
                 </div>
                 <div class="carousel-slide">
-                    <img src="figures/disengagement_annotations_histogram.png" alt="Disengagement behaviors">
-                    <p class="caption"><em>Frequency of disengagement behaviors across successive robot errors. Shows progressive increase in disengagement strategies, with "no prompt" and "looks for researcher" being most prevalent by Error III. Other behaviors include standing up, leaving room, and complete interaction abandonment.</em></p>
+                    <img src="figures/disengagement_annotations_histogram_v2.png" alt="Grouped bar chart of disengagement codes per error">
+                    <p class="caption"><em>Disengagement behaviors across successive robot errors. "No prompt" and "looks for researcher" are the most frequent codes and peak after Error II. Other behaviors include quitting, leaving the room and standing up.</em></p>
                 </div>
             </div>
             <button class="carousel-button prev" onclick="moveCarousel(-1)">&#10094;</button>
@@ -206,27 +164,66 @@
             <div class="carousel-indicators" id="carouselIndicators"></div>
         </div>
 
-        <!-- Main Takeaways -->
-        <h2>Main Takeaways</h2>
-        <ol>
-            <li><strong>Children exhibit unique error recovery patterns:</strong> Unlike adults who persist with self-directed problem-solving, children actively seek external help from adults when robots fail repeatedly.</li>
+        <!-- Design Insights -->
+        <h2>Preliminary Design Insights for Child-Robot Interaction</h2>
+        <p>These insights are hypothesis-generating. They should be validated in longer-term child-robot interaction studies before they inform system design.</p>
+        <table>
+            <thead>
+            <tr>
+                <th>Observed Behavior</th>
+                <th>Possible Explanation</th>
+                <th>Design Insight</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>No detectable change in children's ratings of the robot after successive errors</td>
+                <td>Children may have more flexible conversational expectations of robots</td>
+                <td><strong>Design for Error Tolerance:</strong> Manage errors gracefully; minor, non-critical errors may not need an immediate, elaborate apology.</td>
+            </tr>
+            <tr>
+                <td>A third of the children (17 of 50) looked for or called the researcher</td>
+                <td>Children may expect adults to step in when a tool fails</td>
+                <td><strong>Facilitate External Help-Seeking:</strong> Treat requests for human help, verbal or non-verbal, as a valid strategy and support handing over to a person.</td>
+            </tr>
+            <tr>
+                <td>Children repeated, specified and eventually asked politely</td>
+                <td>Children may apply familiar conversational repair strategies to robots</td>
+                <td><strong>Support Layered Conversational Repair:</strong> Consider reformulation, changes in tone or cadence and politeness markers as possible signals of escalating need.</td>
+            </tr>
+            <tr>
+                <td>Some children disengaged and then re-engaged</td>
+                <td>Brief disengagement may be part of problem-solving rather than abandonment</td>
+                <td><strong>Tolerate Brief Pauses:</strong> Avoid immediately intrusive re-engagement; the appropriate waiting window needs empirical study.</td>
+            </tr>
+            <tr>
+                <td>Latencies tended to be longer and more variable after later errors (descriptive trend)</td>
+                <td>Longer latency could reflect processing, uncertainty, frustration, disengagement or looking for help</td>
+                <td><strong>Explore Timing as a Candidate Failure Signal:</strong> Response latency can be measured in real time and may be worth testing, together with other cues.</td>
+            </tr>
+            </tbody>
+        </table>
 
-            <li><strong>Flexible expectations protect perception:</strong> Robot errors did not negatively impact children's perception across any measured dimension, suggesting developmental advantages in maintaining positive robot relationships despite failures.</li>
+        <!-- Limitations -->
+        <h2>Limitations</h2>
+        <ul>
+            <li>Two specific errors (an interruption; a failure to understand a spoken command), one robot embodiment, one school context, a narrow age range and a culturally homogeneous sample.</li>
+            <li>Very short exposure: the error sequence lasted about 36 seconds on average.</li>
+            <li>All videos were annotated by a single coder. Codes were discussed with a second researcher, but inter-rater reliability could not be computed.</li>
+            <li>The behavioral frequencies are descriptive; differences between errors were not tested for the coded behaviors.</li>
+            <li>Perception was measured with a short questionnaire that showed a ceiling effect, and there was no error-free baseline.</li>
+        </ul>
 
-            <li><strong>Dynamic engagement is adaptive:</strong> Children's cycling between engagement and disengagement represents sophisticated meta-cognition about tool limitations and alternative problem-solving strategies.</li>
+        <p><em>The linked manuscript PDF is an earlier version; the paper is under revision and this page reflects the current version.</em></p>
 
-            <li><strong>Social errors go unnoticed:</strong> Most children ignored robot interruptions, suggesting either developmental differences in social norm sensitivity or more flexible conversational expectations with non-human agents.</li>
-        </ol>
-
-       
         <!-- Citation -->
         <h2>Citation</h2>
         <div class="citation">
-<pre>@inproceedings{parreira2026calling,
-  title={Calling for Backup: How Children Navigate Successive Robot Communication Failures},
+<pre>@unpublished{parreira2026calling,
+  title={Calling for Backup: Design Insights from Children Navigating Successive Robot Communication Failures},
   author={Parreira, Maria Teresa and Neto, Isabel and Rocha, Filipa and Ju, Wendy},
-  booktitle={TBD},
-  year={2026},
+  note={Manuscript under review},
+  year={2026}
 }</pre>
         </div>
 
